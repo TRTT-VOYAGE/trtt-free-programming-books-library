@@ -1,4 +1,4 @@
-# trtt-free-programming-books-library
+# TRTT Free Programming Books Library
 
 ## 👑 DIAMOND KING ASSISTANT — AI COLLABORATOR
 
